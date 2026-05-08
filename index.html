@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 工具箱 · 每日炒股复盘</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { brand: { 50: '#eff6ff', 100: '#dbeafe', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8' } } } } }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <span class="text-xl font-bold tracking-tight">🤖 AI 工具箱</span>
+      <div class="flex gap-4 text-sm font-medium">
+        <a href="#products" class="hover:text-brand-600">产品</a>
+        <a href="#pricing" class="hover:text-brand-600">定价</a>
+        <a href="#referral" class="hover:text-brand-600">推广</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="max-w-5xl mx-auto px-4 pt-24 pb-16 text-center">
+    <h1 class="text-5xl font-extrabold tracking-tight sm:text-6xl bg-gradient-to-r from-brand-600 to-purple-600 bg-clip-text text-transparent">
+      AI 自动写内容 · 自动发布
+    </h1>
+    <p class="mt-6 text-xl text-gray-500 max-w-2xl mx-auto">
+      每天自动生成小红书/知乎/抖音内容 + A股/美股复盘分析，AI 一站式搞定。
+    </p>
+    <div class="mt-10 flex gap-4 justify-center">
+      <a href="#pricing" class="rounded-xl bg-brand-600 px-8 py-4 text-white font-semibold hover:bg-brand-700 transition">立即订阅</a>
+      <a href="#products" class="rounded-xl border px-8 py-4 font-semibold hover:bg-gray-100 transition">了解更多</a>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="max-w-6xl mx-auto px-4 py-20">
+    <h2 class="text-3xl font-bold text-center mb-12">我们的产品</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition">
+        <div class="text-4xl mb-4">📝</div>
+        <h3 class="text-xl font-bold mb-2">AI 内容自动发布</h3>
+        <p class="text-gray-500 mb-4">每天自动生成适配小红书、知乎、抖音的原创内容，AI 写稿 + 自动发布，躺着涨粉。</p>
+        <ul class="text-sm text-gray-500 space-y-1">
+          <li>✓ AI 适配平台风格（小红书 emoji、知乎专业、抖音短平快）</li>
+          <li>✓ 支持「每日炒股」「AI 工具推荐」等栏目</li>
+          <li>✓ Playwright 自动发布到各平台</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-2xl p-8 shadow-sm border hover:shadow-md transition">
+        <div class="text-4xl mb-4">📊</div>
+        <h3 class="text-xl font-bold mb-2">每日炒股复盘</h3>
+        <p class="text-gray-500 mb-4">A股/美股每日复盘分析，AI 自动抓取数据 + 生成图文，不再错过行情。</p>
+        <ul class="text-sm text-gray-500 space-y-1">
+          <li>✓ A股盘后复盘（交易日 15:30）</li>
+          <li>✓ 美股收盘复盘（22:00）</li>
+          <li>✓ AI 分析 + 多平台同步发布</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="bg-white py-20 border-t">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">如何运作</h2>
+      <div class="grid md:grid-cols-3 gap-8 text-center">
+        <div>
+          <div class="w-14 h-14 bg-brand-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-brand-600">1</div>
+          <h3 class="font-semibold mb-2">AI 生成内容</h3>
+          <p class="text-gray-500 text-sm">DeepSeek V4 Pro / Mistral Large 3 驱动，每天自动选题、写稿</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 bg-brand-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-brand-600">2</div>
+          <h3 class="font-semibold mb-2">适配多平台</h3>
+          <p class="text-gray-500 text-sm">自动适配小红书/知乎/抖音格式，含标题、话题、emoji</p>
+        </div>
+        <div>
+          <div class="w-14 h-14 bg-brand-100 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold text-brand-600">3</div>
+          <h3 class="font-semibold mb-2">定时自动发布</h3>
+          <p class="text-gray-500 text-sm">Playwright 浏览器自动登录发布，全程无人值守</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="max-w-6xl mx-auto px-4 py-20">
+    <h2 class="text-3xl font-bold text-center mb-4">定价</h2>
+    <p class="text-gray-500 text-center mb-12">先体验，满意再付费</p>
+    <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+      <!-- Free -->
+      <div class="bg-white rounded-2xl p-8 border hover:shadow-md transition flex flex-col">
+        <h3 class="text-lg font-bold mb-2">体验版</h3>
+        <p class="text-3xl font-extrabold mb-4">¥0</p>
+        <ul class="text-sm text-gray-500 space-y-2 mb-8 flex-1">
+          <li>✓ 每日炒股内容</li>
+          <li>✓ 仅限 1 个平台</li>
+          <li>✓ 手动发布</li>
+        </ul>
+        <a href="https://github.com/yuwenjun940/openclaw-control-ui" class="block text-center rounded-xl border py-3 font-semibold hover:bg-gray-50 transition">免费试用</a>
+      </div>
+      <!-- Pro -->
+      <div class="bg-white rounded-2xl p-8 border-2 border-brand-500 shadow-md flex flex-col relative">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-600 text-white text-xs px-4 py-1 rounded-full">最受欢迎</span>
+        <h3 class="text-lg font-bold mb-2">专业版</h3>
+        <p class="text-3xl font-extrabold mb-4">¥99 <span class="text-sm font-normal text-gray-500">/月</span></p>
+        <ul class="text-sm text-gray-500 space-y-2 mb-8 flex-1">
+          <li>✓ A股 + 美股复盘</li>
+          <li>✓ 全平台发布（小红书/知乎/抖音）</li>
+          <li>✓ AI 工具推荐内容</li>
+          <li>✓ 自动发布</li>
+        </ul>
+        <a href="#" class="block text-center rounded-xl bg-brand-600 text-white py-3 font-semibold hover:bg-brand-700 transition">订阅 Pro</a>
+      </div>
+      <!-- Premium -->
+      <div class="bg-white rounded-2xl p-8 border hover:shadow-md transition flex flex-col">
+        <h3 class="text-lg font-bold mb-2">旗舰版</h3>
+        <p class="text-3xl font-extrabold mb-4">¥299 <span class="text-sm font-normal text-gray-500">/月</span></p>
+        <ul class="text-sm text-gray-500 space-y-2 mb-8 flex-1">
+          <li>✓ 专业版所有功能</li>
+          <li>✓ 自定义内容主题</li>
+          <li>✓ 优先客服支持</li>
+          <li>✓ 专属微信群</li>
+        </ul>
+        <a href="#" class="block text-center rounded-xl border py-3 font-semibold hover:bg-gray-50 transition">订阅旗舰</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Referral (裂变) -->
+  <section id="referral" class="bg-white py-20 border-t">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <div class="text-5xl mb-6">🚀</div>
+      <h2 class="text-3xl font-bold mb-4">推荐好友，赚取佣金</h2>
+      <p class="text-gray-500 max-w-xl mx-auto mb-8">
+        每推荐一位好友订阅专业版，你获得 <strong class="text-brand-600">30% 佣金</strong>。
+        好友获 <strong class="text-brand-600">首月 8 折</strong>，双方都赚！
+      </p>
+      <div class="grid md:grid-cols-3 gap-6 text-center mb-10">
+        <div class="p-4">
+          <div class="text-2xl font-bold text-brand-600">30%</div>
+          <div class="text-sm text-gray-500">你的佣金</div>
+        </div>
+        <div class="p-4">
+          <div class="text-2xl font-bold text-brand-600">8 折</div>
+          <div class="text-sm text-gray-500">好友优惠</div>
+        </div>
+        <div class="p-4">
+          <div class="text-2xl font-bold text-brand-600">无限</div>
+          <div class="text-sm text-gray-500">推荐人数</div>
+        </div>
+      </div>
+      <a href="#" class="inline-block rounded-xl bg-brand-600 px-10 py-4 text-white font-semibold hover:bg-brand-700 transition">获取专属推广链接</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t py-8 text-center text-sm text-gray-400">
+    <p>© 2026 AI 工具箱 · 由 NVIDIA API + OpenClaw 驱动</p>
+    <p class="mt-1">
+      <a href="https://github.com/yuwenjun940/openclaw-control-ui" class="hover:text-gray-600">GitHub</a>
+    </p>
+  </footer>
+
+</body>
+</html>
